@@ -1,7 +1,6 @@
 
 cd /
-THEME='theme={"background": "#ffffff", "foreground": "#24292f", "cursor": "#0969da", "cursorAccent": "#ffffff", "selectionBackground": "#0969da33", "black": "#24292f", "red": "#cf222e", "green": "#116329", "yellow": "#4d2d00", "blue": "#0969da", "magenta": "#8250df", "cyan": "#1b7c83", "white": "#6e7781", "brightBlack": "#57606a", "brightRed": "#a40e26", "brightGreen": "#1a7f37", "brightYellow": "#633c01", "brightBlue": "#218bff", "brightMagenta": "#a475f9", "brightCyan": "#3192aa", "brightWhite": "#8c959f"}'
+THEME='theme={"background": "#F5F5F5", "foreground": "#333333", "cursor": "#54494B", "cursorAccent": "#F5F5F5", "selectionBackground": "#C9D0D9", "black": "#333333", "red": "#AA3731", "green": "#A3E4B5", "yellow": "#7A3E9D", "blue": "#4B69C6", "magenta": "#9C5D27", "cyan": "#448C27", "white": "#AAAAAA", "brightBlack": "#777777", "brightRed": "#D14D41", "brightGreen": "#BCEAC8", "brightYellow": "#9B59B6", "brightBlue": "#5C7CFA", "brightMagenta": "#B87333", "brightCyan": "#52A832", "brightWhite": "#E0E0E0"}'
 nohup ttyd -p 3389 -W -a -b /terminal -c Ivan:Ivan-124 -t "$THEME" sh -c 'tmux new -A -s "${1:-main}"' _ > /data/soft/ttyd.log 2>&1 &
 
 # pkill -f ttyd
-
