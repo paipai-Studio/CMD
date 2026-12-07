@@ -23,3 +23,4 @@
 * [022 Paddle RUN GPU](main/022/run.py)
 * [023 install docker](main/023/run.sh)
 * [024 install xunlei docker](main/024/run.sh)
+* [025 SSH Server ttyd&tmux](main/025/run.sh)
